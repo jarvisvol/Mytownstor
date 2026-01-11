@@ -1,0 +1,7 @@
+{
+  "name": "MyTownStore Marketplace",
+  "description": "A local commerce discovery platform connecting shoppers with local Shopify merchants by city and category.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
